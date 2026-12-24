@@ -1,0 +1,13 @@
+train: /home/ssafy/yolov5/custom_data/train/images
+val: /home/ssafy/yolov5/custom_data/valid/images
+test: /home/ssafy/yolov5/custom_data/test/images
+
+nc: 2
+names: ['back panel', 'board panel']
+
+roboflow:
+  workspace: s-workspace-dpnz6
+  project: panel_261130
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/s-workspace-dpnz6/panel_261130/dataset/1

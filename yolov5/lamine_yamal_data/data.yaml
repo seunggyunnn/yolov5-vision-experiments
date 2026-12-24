@@ -1,0 +1,13 @@
+train: /home/ssafy/yolov5/lamine_yamal_data/train/images
+val: /home/ssafy/yolov5/lamine_yamal_data/valid/images
+test: /home/ssafy/yolov5/lamine_yamal_data/test/images
+
+nc: 1
+names: ['lamine-yamal']
+
+roboflow:
+  workspace: s-workspace-dpnz6
+  project: lamine_yamal
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/s-workspace-dpnz6/lamine_yamal/dataset/1
